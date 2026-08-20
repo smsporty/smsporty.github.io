@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sportybet.android",
+      "sha256_cert_fingerprints": [
+        "B9:11:78:54:A9:16:FF:25:4B:21:BE:2D:25:50:3C:A9:68:DB:E2:1D:38:87:AF:79:C4:21:3F:C3:6E:D4:D4:E0"
+      ]
+    }
+  }
+]
